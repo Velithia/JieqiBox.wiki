@@ -55,4 +55,4 @@ The objective and winning conditions are the same as in standard Xiangqi. A play
 *   The player **resigns**.
 
 ### Piece Value
-Chariot >> Cannon > Horse >> Advisor ≈ Bishop > Pawn
+Chariot (Rook) >> Cannon > Horse (Knight) >> Advisor ≈ Elephant (Bishop) > Soldier (Pawn)
