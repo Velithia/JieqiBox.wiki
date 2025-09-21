@@ -53,3 +53,6 @@ The objective and winning conditions are the same as in standard Xiangqi. A play
 *   **Stalemated (困毙).** (The player has no legal moves left).
 *   Subjected to illegal perpetual attacks.
 *   The player **resigns**.
+
+### Piece Value
+Chariot >> Cannon > Horse >> Advisor ≈ Bishop > Pawn
