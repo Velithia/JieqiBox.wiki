@@ -10,8 +10,8 @@
 
 Jieqi uses the exact same board and pieces as Xiangqi. The key difference is that pieces can be in one of two states:
 
-*   **Hidden Piece (also called Unrevealed or Dark Piece):** A piece that is face-down. Its identity is unknown.
-*   **Revealed Piece (also called Bright Piece):** A piece that is face-up. Its identity is visible.
+*   **Hidden Piece (also called Unrevealed or Dark Piece (Chinese: 暗子)):** A piece that is face-down. Its identity is unknown.
+*   **Revealed Piece (also called Bright Piece (Chinese: 明子)):** A piece that is face-up. Its identity is visible.
 
 ### Setup
 
